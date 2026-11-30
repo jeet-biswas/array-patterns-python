@@ -354,3 +354,4 @@ half-open intervals. See each implementation for its exact contract.
 | 326 | [Smallest common heater radius covering all house positions](arrays/minimum_heater_radius.py) | O(m log m + n log(m + 1)) time, O(m) space | [Explanation](notes/minimum_heater_radius.md) |
 | 327 | [Sum fixed-width windows starting at every circular position](arrays/circular_window_sums.py) | O(n) time, O(n) output space | [Explanation](notes/circular_window_sums.md) |
 | 328 | [Compute sliding sums with weights one through the window width](arrays/sliding_position_weighted_sums.py) | O(n) time, O(n) output space | [Explanation](notes/sliding_position_weighted_sums.md) |
+| 329 | [Count distinct values in each fixed-width window](arrays/sliding_distinct_counts.py) | Expected O(n) time, O(min(n, k)) auxiliary space plus output | [Explanation](notes/sliding_distinct_counts.md) |
