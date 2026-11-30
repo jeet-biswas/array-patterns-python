@@ -360,3 +360,4 @@ half-open intervals. See each implementation for its exact contract.
 | 332 | [Count all contiguous windows containing distinct values](arrays/count_duplicate_free_subarrays.py) | Expected O(n) time, O(n) space | [Explanation](notes/count_duplicate_free_subarrays.md) |
 | 333 | [Count subarrays whose sum equals their length](arrays/count_sum_equals_length_subarrays.py) | Expected O(n) time, O(n) space | [Explanation](notes/count_sum_equals_length_subarrays.md) |
 | 334 | [Longest subarray with average at least an integer threshold](arrays/longest_average_threshold_window.py) | O(n) time, O(n) space | [Explanation](notes/longest_average_threshold_window.md) |
+| 335 | [Find the exact largest average of a fixed-size window](arrays/maximum_fixed_window_average.py) | O(n) arithmetic operations, O(1) auxiliary space | [Explanation](notes/maximum_fixed_window_average.md) |
