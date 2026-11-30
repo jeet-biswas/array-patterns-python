@@ -359,3 +359,4 @@ half-open intervals. See each implementation for its exact contract.
 | 331 | [Longest window with every value frequency at most k](arrays/longest_frequency_capped_window.py) | Expected O(n) time, O(n) space | [Explanation](notes/longest_frequency_capped_window.md) |
 | 332 | [Count all contiguous windows containing distinct values](arrays/count_duplicate_free_subarrays.py) | Expected O(n) time, O(n) space | [Explanation](notes/count_duplicate_free_subarrays.md) |
 | 333 | [Count subarrays whose sum equals their length](arrays/count_sum_equals_length_subarrays.py) | Expected O(n) time, O(n) space | [Explanation](notes/count_sum_equals_length_subarrays.md) |
+| 334 | [Longest subarray with average at least an integer threshold](arrays/longest_average_threshold_window.py) | O(n) time, O(n) space | [Explanation](notes/longest_average_threshold_window.md) |
