@@ -356,3 +356,4 @@ half-open intervals. See each implementation for its exact contract.
 | 328 | [Compute sliding sums with weights one through the window width](arrays/sliding_position_weighted_sums.py) | O(n) time, O(n) output space | [Explanation](notes/sliding_position_weighted_sums.md) |
 | 329 | [Count distinct values in each fixed-width window](arrays/sliding_distinct_counts.py) | Expected O(n) time, O(min(n, k)) auxiliary space plus output | [Explanation](notes/sliding_distinct_counts.md) |
 | 330 | [Select a ranked value in every fixed-size window](arrays/sliding_kth_smallest.py) | O(nw + w log w) time, O(w) auxiliary space plus output | [Explanation](notes/sliding_kth_smallest.md) |
+| 331 | [Longest window with every value frequency at most k](arrays/longest_frequency_capped_window.py) | Expected O(n) time, O(n) space | [Explanation](notes/longest_frequency_capped_window.md) |
