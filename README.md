@@ -374,3 +374,4 @@ half-open intervals. See each implementation for its exact contract.
 | 346 | [Partition positive array elements into k equal-sum groups](arrays/can_partition_k_equal_sums.py) | O(n 2^n) time, O(2^n) space | [Explanation](notes/can_partition_k_equal_sums.md) |
 | 347 | [Count plus-or-minus sign assignments reaching a target](arrays/count_target_sign_assignments.py) | Expected O(nR) time, O(R) space | [Explanation](notes/count_target_sign_assignments.md) |
 | 348 | [Maximize the array sum after exactly k sign reversals](arrays/maximum_sum_exact_negations.py) | O(n log n) time, O(n) space | [Explanation](notes/maximum_sum_exact_negations.md) |
+| 349 | [Equalize values by incrementing all but one per move](arrays/minimum_all_but_one_increments.py) | O(n) time, O(1) space | [Explanation](notes/minimum_all_but_one_increments.md) |
