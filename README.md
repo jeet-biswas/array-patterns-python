@@ -369,3 +369,4 @@ half-open intervals. See each implementation for its exact contract.
 | 341 | [Remove adjacent equal colors at minimum deletion cost](arrays/minimum_adjacent_color_removal_cost.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/minimum_adjacent_color_removal_cost.md) |
 | 342 | [Recover array values from their prefix XORs](arrays/recover_from_prefix_xors.py) | O(n) bitwise operations, O(n) output space | [Explanation](notes/recover_from_prefix_xors.md) |
 | 343 | [Count index subsets with a requested XOR result](arrays/count_subsets_target_xor.py) | Expected O(nR) map/bitwise operations, O(R) states | [Explanation](notes/count_subsets_target_xor.md) |
+| 344 | [Pair two arrays to minimize their total XOR cost](arrays/minimum_xor_pairing_sum.py) | O(n 2^n) state transitions, O(2^n) space | [Explanation](notes/minimum_xor_pairing_sum.md) |
