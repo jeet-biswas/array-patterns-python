@@ -363,3 +363,4 @@ half-open intervals. See each implementation for its exact contract.
 | 335 | [Find the exact largest average of a fixed-size window](arrays/maximum_fixed_window_average.py) | O(n) arithmetic operations, O(1) auxiliary space | [Explanation](notes/maximum_fixed_window_average.md) |
 | 336 | [Maximum subarray sum with a minimum required length](arrays/maximum_sum_at_least_length.py) | O(n) time, O(n) space | [Explanation](notes/maximum_sum_at_least_length.md) |
 | 337 | [Maximize two value differences plus an index distance](arrays/maximum_absolute_pair_expression.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/maximum_absolute_pair_expression.md) |
+| 338 | [Largest sum of exactly three increasing subsequence values](arrays/maximum_increasing_triplet_sum.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/maximum_increasing_triplet_sum.md) |
