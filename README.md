@@ -365,3 +365,4 @@ half-open intervals. See each implementation for its exact contract.
 | 337 | [Maximize two value differences plus an index distance](arrays/maximum_absolute_pair_expression.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/maximum_absolute_pair_expression.md) |
 | 338 | [Largest sum of exactly three increasing subsequence values](arrays/maximum_increasing_triplet_sum.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/maximum_increasing_triplet_sum.md) |
 | 339 | [Smallest product of two distinct-index values](arrays/minimum_product_pair.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/minimum_product_pair.md) |
+| 340 | [Minimize the range after adding or subtracting k at each index](arrays/minimum_range_after_signed_adjustments.py) | O(n log n) time, O(n) space | [Explanation](notes/minimum_range_after_signed_adjustments.md) |
