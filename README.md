@@ -376,3 +376,4 @@ half-open intervals. See each implementation for its exact contract.
 | 348 | [Maximize the array sum after exactly k sign reversals](arrays/maximum_sum_exact_negations.py) | O(n log n) time, O(n) space | [Explanation](notes/maximum_sum_exact_negations.md) |
 | 349 | [Equalize values by incrementing all but one per move](arrays/minimum_all_but_one_increments.py) | O(n) time, O(1) space | [Explanation](notes/minimum_all_but_one_increments.md) |
 | 350 | [Maximize score by repeatedly taking a value and replacing it by its ceiling third](arrays/maximum_score_repeated_thirds.py) | O(n + k log(n + 1)) heap operations, O(n) space | [Explanation](notes/maximum_score_repeated_thirds.md) |
+| 351 | [Simulate repeated minimum-value multiplication with index ties](arrays/repeated_minimum_multiplication.py) | O(n + k log(n + 1)) heap operations, O(n) space | [Explanation](notes/repeated_minimum_multiplication.md) |
