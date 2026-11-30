@@ -380,3 +380,4 @@ half-open intervals. See each implementation for its exact contract.
 | 352 | [Minimize pile totals by repeatedly removing half of a pile](arrays/minimum_stones_after_halving.py) | O(n + k log(n + 1)) heap operations, O(n) space | [Explanation](notes/minimum_stones_after_halving.md) |
 | 353 | [Select a ranked fraction formed by two sorted positive values](arrays/kth_smallest_array_fraction.py) | O(n + k log(n + 1)) rational/heap operations, O(n) space | [Explanation](notes/kth_smallest_array_fraction.md) |
 | 354 | [Count closed intervals covering each query position](arrays/closed_interval_coverage_counts.py) | O(n log n + q log(n + 1)) time, O(n + q) space | [Explanation](notes/closed_interval_coverage_counts.md) |
+| 355 | [Find the shortest closed interval covering each query](arrays/smallest_covering_interval_lengths.py) | O(n log n + q log q) time, O(n + q) space | [Explanation](notes/smallest_covering_interval_lengths.md) |
