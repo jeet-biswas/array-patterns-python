@@ -372,3 +372,4 @@ half-open intervals. See each implementation for its exact contract.
 | 344 | [Pair two arrays to minimize their total XOR cost](arrays/minimum_xor_pairing_sum.py) | O(n 2^n) state transitions, O(2^n) space | [Explanation](notes/minimum_xor_pairing_sum.md) |
 | 345 | [Assign line positions to capacity-limited factories at minimum distance](arrays/minimum_robot_factory_distance.py) | O(n log n + m log m + mn squared) time, O(n + m) space | [Explanation](notes/minimum_robot_factory_distance.md) |
 | 346 | [Partition positive array elements into k equal-sum groups](arrays/can_partition_k_equal_sums.py) | O(n 2^n) time, O(2^n) space | [Explanation](notes/can_partition_k_equal_sums.md) |
+| 347 | [Count plus-or-minus sign assignments reaching a target](arrays/count_target_sign_assignments.py) | Expected O(nR) time, O(R) space | [Explanation](notes/count_target_sign_assignments.md) |
