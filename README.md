@@ -367,3 +367,4 @@ half-open intervals. See each implementation for its exact contract.
 | 339 | [Smallest product of two distinct-index values](arrays/minimum_product_pair.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/minimum_product_pair.md) |
 | 340 | [Minimize the range after adding or subtracting k at each index](arrays/minimum_range_after_signed_adjustments.py) | O(n log n) time, O(n) space | [Explanation](notes/minimum_range_after_signed_adjustments.md) |
 | 341 | [Remove adjacent equal colors at minimum deletion cost](arrays/minimum_adjacent_color_removal_cost.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/minimum_adjacent_color_removal_cost.md) |
+| 342 | [Recover array values from their prefix XORs](arrays/recover_from_prefix_xors.py) | O(n) bitwise operations, O(n) output space | [Explanation](notes/recover_from_prefix_xors.md) |
