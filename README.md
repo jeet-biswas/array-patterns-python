@@ -390,3 +390,4 @@ half-open intervals. See each implementation for its exact contract.
 | 362 | [Maximum subarray sum with equal endpoint values](arrays/max_sum_equal_endpoint_window.py) | Expected O(n) time, O(n) space | [Explanation](notes/max_sum_equal_endpoint_window.md) |
 | 363 | [Sum the sums of every contiguous subarray](arrays/sum_all_subarray_sums.py) | O(n) arithmetic operations, O(1) auxiliary space | [Explanation](notes/sum_all_subarray_sums.md) |
 | 364 | [Sum the products of every contiguous subarray](arrays/sum_all_subarray_products.py) | O(n) arithmetic operations, O(1) auxiliary integer slots | [Explanation](notes/sum_all_subarray_products.md) |
+| 365 | [Sum XOR values over every contiguous subarray](arrays/sum_all_subarray_xors.py) | O(nB) arithmetic/bitwise operations, O(B) auxiliary integer slots | [Explanation](notes/sum_all_subarray_xors.md) |
