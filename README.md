@@ -385,3 +385,4 @@ half-open intervals. See each implementation for its exact contract.
 | 357 | [Maximum subarray sum with one optionally scaled inner segment](arrays/max_subarray_scaled_segment.py) | O(n) time, O(1) space | [Explanation](notes/max_subarray_scaled_segment.md) |
 | 358 | [Maximize a paired dot product by reversing one array segment](arrays/max_dot_product_after_reversal.py) | O(n squared) time, O(1) auxiliary space | [Explanation](notes/max_dot_product_after_reversal.md) |
 | 359 | [Maximize adjacent absolute differences with one reversal](arrays/max_adjacent_distance_after_reversal.py) | O(n) time, O(1) space | [Explanation](notes/max_adjacent_distance_after_reversal.md) |
+| 360 | [Remove the fewest values so maximum is at most a multiple of minimum](arrays/minimum_removals_bounded_ratio.py) | O(n log n) time, O(n) space | [Explanation](notes/minimum_removals_bounded_ratio.md) |
