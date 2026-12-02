@@ -411,3 +411,4 @@ half-open intervals. See each implementation for its exact contract.
 | 383 | [Select distinct values from distinct rows](arrays/max_unique_row_selection_sum.py) | O(N + u r 2^r) expected time, O(u r + 2^r) space | [Explanation](notes/max_unique_row_selection_sum.md) |
 | 384 | [Maximize row selections with column movement costs](arrays/max_matrix_points_movement.py) | O(r + r c) time, O(c) space | [Explanation](notes/max_matrix_points_movement.md) |
 | 385 | [Minimize a falling path with different consecutive columns](arrays/minimum_falling_path_different_columns.py) | O(r + r c) time, O(c) space | [Explanation](notes/minimum_falling_path_different_columns.md) |
+| 386 | [Find the largest plus of ones](arrays/largest_binary_plus_order.py) | O(r + r c) time, O(r c) space | [Explanation](notes/largest_binary_plus_order.md) |
