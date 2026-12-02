@@ -334,13 +334,13 @@ half-open intervals. See each implementation for its exact contract.
 | 306 | [Shortest contiguous window containing an ordered subsequence](arrays/shortest_subsequence_window.py) | O(nm) time, O(m) auxiliary space | [Explanation](notes/shortest_subsequence_window.md) |
 | 307 | [Count nonempty index subsets attaining the largest bitwise OR](arrays/count_maximum_or_subsets.py) | Expected O(nR) map/bitwise operations, O(R) states | [Explanation](notes/count_maximum_or_subsets.md) |
 | 308 | [Sum XOR results over every index subset](arrays/sum_subset_xors.py) | O(n) bitwise operations, O(1) auxiliary integer slots | [Explanation](notes/sum_subset_xors.md) |
-| 309 | [Shortest window at each index attaining its entire suffix OR](arrays/shortest_suffix_or_windows.py) | O(nB) bit operations, O(B) auxiliary space plus output | [Explanation](notes/shortest_suffix_or_windows.md) |
+| 309 | [Shortest window at each index attaining its entire suffix OR](arrays/shortest_suffix_or_windows.py) | O(nB) arithmetic/bitwise operations, O(B) auxiliary space plus output | [Explanation](notes/shortest_suffix_or_windows.md) |
 | 310 | [Longest window attaining the maximum possible subarray AND](arrays/longest_maximum_and_subarray.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/longest_maximum_and_subarray.md) |
 | 311 | [Count contiguous subarrays with a specified bitwise AND](arrays/count_subarrays_and_value.py) | Expected O(nB) map/bitwise operations, O(B) states | [Explanation](notes/count_subarrays_and_value.md) |
 | 312 | [Closest bitwise-AND window value to a target](arrays/closest_subarray_and_difference.py) | Expected O(nB) set/bitwise operations, O(B) states | [Explanation](notes/closest_subarray_and_difference.md) |
-| 313 | [Count index pairs whose XOR lies in an inclusive interval](arrays/count_pairs_xor_interval.py) | O(nB) bit operations, O(nB) space | [Explanation](notes/count_pairs_xor_interval.md) |
+| 313 | [Count index pairs whose XOR lies in an inclusive interval](arrays/count_pairs_xor_interval.py) | O(nB) arithmetic/bitwise operations, O(nB) space | [Explanation](notes/count_pairs_xor_interval.md) |
 | 314 | [Answer maximum-XOR queries with value upper limits](arrays/max_xor_under_limits.py) | O(n log n + q log q + (n + q)B) time, O(nB + q) space | [Explanation](notes/max_xor_under_limits.md) |
-| 315 | [Largest XOR over all contiguous nonempty subarrays](arrays/maximum_subarray_xor.py) | O(nB) bit operations, O(nB) space | [Explanation](notes/maximum_subarray_xor.md) |
+| 315 | [Largest XOR over all contiguous nonempty subarrays](arrays/maximum_subarray_xor.py) | O(nB) arithmetic/bitwise operations, O(nB) space | [Explanation](notes/maximum_subarray_xor.md) |
 | 316 | [Largest array OR after shifting one chosen value](arrays/maximum_or_one_shift.py) | O(n) bitwise operations, O(n) auxiliary integer slots | [Explanation](notes/maximum_or_one_shift.md) |
 | 317 | [Answer static range AND queries with a sparse table](arrays/range_bitwise_and_queries.py) | O(n log(n + 1) + q) bitwise operations, O(n log(n + 1) + q) space | [Explanation](notes/range_bitwise_and_queries.md) |
 | 318 | [Largest pair sum among values with equal decimal digit sums](arrays/max_pair_sum_equal_digit_sum.py) | O(nD) digit operations, O(n) space | [Explanation](notes/max_pair_sum_equal_digit_sum.md) |
@@ -382,3 +382,4 @@ half-open intervals. See each implementation for its exact contract.
 | 354 | [Count closed intervals covering each query position](arrays/closed_interval_coverage_counts.py) | O(n log n + q log(n + 1)) time, O(n + q) space | [Explanation](notes/closed_interval_coverage_counts.md) |
 | 355 | [Find the shortest closed interval covering each query](arrays/smallest_covering_interval_lengths.py) | O(n log n + q log q) time, O(n + q) space | [Explanation](notes/smallest_covering_interval_lengths.md) |
 | 356 | [Find the earliest-starting interval at or beyond each end](arrays/right_interval_indices.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/right_interval_indices.md) |
+| 357 | [Maximum subarray sum with one optionally scaled inner segment](arrays/max_subarray_scaled_segment.py) | O(n) time, O(1) space | [Explanation](notes/max_subarray_scaled_segment.md) |
