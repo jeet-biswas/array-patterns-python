@@ -418,3 +418,4 @@ half-open intervals. See each implementation for its exact contract.
 | 390 | [Find the longest increasing path across grid columns](arrays/maximum_increasing_grid_moves.py) | O(r + r c) time, O(r) space | [Explanation](notes/maximum_increasing_grid_moves.md) |
 | 391 | [Find the initial health needed for a grid path](arrays/minimum_initial_grid_health.py) | O(r + r c) time, O(c) space | [Explanation](notes/minimum_initial_grid_health.md) |
 | 392 | [Count grid paths with a divisible sum](arrays/count_grid_paths_divisible_sum.py) | O(r + r c k) arithmetic operations, O(c k) integer slots | [Explanation](notes/count_grid_paths_divisible_sum.md) |
+| 393 | [Find the greatest nonnegative grid path product](arrays/maximum_nonnegative_grid_product.py) | O(r + r c) arithmetic operations, O(c) integer slots | [Explanation](notes/maximum_nonnegative_grid_product.md) |
