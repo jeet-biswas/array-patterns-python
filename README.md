@@ -413,3 +413,4 @@ half-open intervals. See each implementation for its exact contract.
 | 385 | [Minimize a falling path with different consecutive columns](arrays/minimum_falling_path_different_columns.py) | O(r + r c) time, O(c) space | [Explanation](notes/minimum_falling_path_different_columns.md) |
 | 386 | [Find the largest plus of ones](arrays/largest_binary_plus_order.py) | O(r + r c) time, O(r c) space | [Explanation](notes/largest_binary_plus_order.md) |
 | 387 | [Find the largest square with an all-one border](arrays/largest_one_bordered_square.py) | O(r + r c min(r, c)) time, O(r c) space | [Explanation](notes/largest_one_bordered_square.md) |
+| 388 | [Sort every downward-right matrix diagonal](arrays/sort_matrix_diagonals.py) | O(r + r c log(min(r, c) + 1)) time, O(r + r c) space including output | [Explanation](notes/sort_matrix_diagonals.md) |
