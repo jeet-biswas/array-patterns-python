@@ -401,3 +401,4 @@ half-open intervals. See each implementation for its exact contract.
 | 373 | [Find the nearest strictly smaller predecessor at each index](arrays/previous_smaller_indices.py) | O(n) time, O(n) space | [Explanation](notes/previous_smaller_indices.md) |
 | 374 | [Count visible height pairs allowing equal-height intermediates](arrays/count_visible_height_pairs.py) | O(n) time, O(n) space | [Explanation](notes/count_visible_height_pairs.md) |
 | 375 | [Count strictly increasing index subsequences of every length](arrays/count_increasing_subsequences.py) | O(n log(n + 1)) arithmetic operations, O(n) space | [Explanation](notes/count_increasing_subsequences.md) |
+| 376 | [Longest subsequence with strictly increasing successive differences](arrays/longest_convex_subsequence.py) | O(n cubed) time, O(n squared) space | [Explanation](notes/longest_convex_subsequence.md) |
