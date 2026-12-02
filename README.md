@@ -404,3 +404,4 @@ half-open intervals. See each implementation for its exact contract.
 | 376 | [Longest subsequence with strictly increasing successive differences](arrays/longest_convex_subsequence.py) | O(n cubed) time, O(n squared) space | [Explanation](notes/longest_convex_subsequence.md) |
 | 377 | [Longest subsequence with bounded changes between successive values](arrays/longest_bounded_step_subsequence.py) | O(n squared) time, O(n) space | [Explanation](notes/longest_bounded_step_subsequence.md) |
 | 378 | [Count decompositions into opposite-monotone nonnegative arrays](arrays/count_monotone_sum_decompositions.py) | O(n + sum(values)) arithmetic operations, O(M + 1) space | [Explanation](notes/count_monotone_sum_decompositions.md) |
+| 379 | [Count contiguous partitions whose blocks have bounded value spread](arrays/count_bounded_spread_partitions.py) | O(n) deque/arithmetic operations, O(n) space | [Explanation](notes/count_bounded_spread_partitions.md) |
