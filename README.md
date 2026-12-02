@@ -384,3 +384,4 @@ half-open intervals. See each implementation for its exact contract.
 | 356 | [Find the earliest-starting interval at or beyond each end](arrays/right_interval_indices.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/right_interval_indices.md) |
 | 357 | [Maximum subarray sum with one optionally scaled inner segment](arrays/max_subarray_scaled_segment.py) | O(n) time, O(1) space | [Explanation](notes/max_subarray_scaled_segment.md) |
 | 358 | [Maximize a paired dot product by reversing one array segment](arrays/max_dot_product_after_reversal.py) | O(n squared) time, O(1) auxiliary space | [Explanation](notes/max_dot_product_after_reversal.md) |
+| 359 | [Maximize adjacent absolute differences with one reversal](arrays/max_adjacent_distance_after_reversal.py) | O(n) time, O(1) space | [Explanation](notes/max_adjacent_distance_after_reversal.md) |
