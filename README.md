@@ -421,3 +421,4 @@ half-open intervals. See each implementation for its exact contract.
 | 393 | [Find the greatest nonnegative grid path product](arrays/maximum_nonnegative_grid_product.py) | O(r + r c) arithmetic operations, O(c) integer slots | [Explanation](notes/maximum_nonnegative_grid_product.md) |
 | 394 | [Count every all-one submatrix](arrays/count_all_one_submatrices.py) | O(r + r c) time, O(c) space | [Explanation](notes/count_all_one_submatrices.md) |
 | 395 | [Find the longest straight line of ones](arrays/longest_binary_matrix_line.py) | O(r + r c) time, O(c) space | [Explanation](notes/longest_binary_matrix_line.md) |
+| 396 | [Find the largest zero-sum submatrix area](arrays/largest_zero_sum_submatrix_area.py) | O(r + r² c) expected time, O(c) space | [Explanation](notes/largest_zero_sum_submatrix_area.md) |
