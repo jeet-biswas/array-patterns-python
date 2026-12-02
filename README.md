@@ -409,3 +409,4 @@ half-open intervals. See each implementation for its exact contract.
 | 381 | [Partition an array with duplicate penalties](arrays/minimum_trimmed_partition_cost.py) | O(n²) time, O(n) space | [Explanation](notes/minimum_trimmed_partition_cost.md) |
 | 382 | [Count distinct subarrays with limited divisible elements](arrays/count_distinct_subarrays_limited_divisible.py) | O(n²) expected time and space | [Explanation](notes/count_distinct_subarrays_limited_divisible.md) |
 | 383 | [Select distinct values from distinct rows](arrays/max_unique_row_selection_sum.py) | O(N + u r 2^r) expected time, O(u r + 2^r) space | [Explanation](notes/max_unique_row_selection_sum.md) |
+| 384 | [Maximize row selections with column movement costs](arrays/max_matrix_points_movement.py) | O(r + r c) time, O(c) space | [Explanation](notes/max_matrix_points_movement.md) |
