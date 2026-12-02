@@ -388,3 +388,4 @@ half-open intervals. See each implementation for its exact contract.
 | 360 | [Remove the fewest values so maximum is at most a multiple of minimum](arrays/minimum_removals_bounded_ratio.py) | O(n log n) time, O(n) space | [Explanation](notes/minimum_removals_bounded_ratio.md) |
 | 361 | [Longest subarray whose sum is divisible by a modulus](arrays/longest_divisible_sum_window.py) | Expected O(n) time, O(min(n, m)) space | [Explanation](notes/longest_divisible_sum_window.md) |
 | 362 | [Maximum subarray sum with equal endpoint values](arrays/max_sum_equal_endpoint_window.py) | Expected O(n) time, O(n) space | [Explanation](notes/max_sum_equal_endpoint_window.md) |
+| 363 | [Sum the sums of every contiguous subarray](arrays/sum_all_subarray_sums.py) | O(n) arithmetic operations, O(1) auxiliary space | [Explanation](notes/sum_all_subarray_sums.md) |
