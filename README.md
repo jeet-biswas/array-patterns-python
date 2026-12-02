@@ -406,3 +406,4 @@ half-open intervals. See each implementation for its exact contract.
 | 378 | [Count decompositions into opposite-monotone nonnegative arrays](arrays/count_monotone_sum_decompositions.py) | O(n + sum(values)) arithmetic operations, O(M + 1) space | [Explanation](notes/count_monotone_sum_decompositions.md) |
 | 379 | [Count contiguous partitions whose blocks have bounded value spread](arrays/count_bounded_spread_partitions.py) | O(n) deque/arithmetic operations, O(n) space | [Explanation](notes/count_bounded_spread_partitions.md) |
 | 380 | [Maximum sum of exactly k disjoint nonempty subarrays](arrays/max_sum_k_disjoint_subarrays.py) | O(nk) time, O(k) space | [Explanation](notes/max_sum_k_disjoint_subarrays.md) |
+| 381 | [Partition an array with duplicate penalties](arrays/minimum_trimmed_partition_cost.py) | O(n²) time, O(n) space | [Explanation](notes/minimum_trimmed_partition_cost.md) |
