@@ -387,3 +387,4 @@ half-open intervals. See each implementation for its exact contract.
 | 359 | [Maximize adjacent absolute differences with one reversal](arrays/max_adjacent_distance_after_reversal.py) | O(n) time, O(1) space | [Explanation](notes/max_adjacent_distance_after_reversal.md) |
 | 360 | [Remove the fewest values so maximum is at most a multiple of minimum](arrays/minimum_removals_bounded_ratio.py) | O(n log n) time, O(n) space | [Explanation](notes/minimum_removals_bounded_ratio.md) |
 | 361 | [Longest subarray whose sum is divisible by a modulus](arrays/longest_divisible_sum_window.py) | Expected O(n) time, O(min(n, m)) space | [Explanation](notes/longest_divisible_sum_window.md) |
+| 362 | [Maximum subarray sum with equal endpoint values](arrays/max_sum_equal_endpoint_window.py) | Expected O(n) time, O(n) space | [Explanation](notes/max_sum_equal_endpoint_window.md) |
