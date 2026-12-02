@@ -398,3 +398,4 @@ half-open intervals. See each implementation for its exact contract.
 | 370 | [Find the left rotation scoring most values at or below their indices](arrays/best_rotation_index_score.py) | O(n) time, O(n) space | [Explanation](notes/best_rotation_index_score.md) |
 | 371 | [Largest window minimum for every possible window length](arrays/maximum_window_minimums.py) | O(n) time, O(n) space | [Explanation](notes/maximum_window_minimums.md) |
 | 372 | [Find the second strictly greater value to the right](arrays/second_greater_right.py) | O(n) time, O(n) space | [Explanation](notes/second_greater_right.md) |
+| 373 | [Find the nearest strictly smaller predecessor at each index](arrays/previous_smaller_indices.py) | O(n) time, O(n) space | [Explanation](notes/previous_smaller_indices.md) |
