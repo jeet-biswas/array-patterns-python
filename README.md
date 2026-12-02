@@ -407,3 +407,4 @@ half-open intervals. See each implementation for its exact contract.
 | 379 | [Count contiguous partitions whose blocks have bounded value spread](arrays/count_bounded_spread_partitions.py) | O(n) deque/arithmetic operations, O(n) space | [Explanation](notes/count_bounded_spread_partitions.md) |
 | 380 | [Maximum sum of exactly k disjoint nonempty subarrays](arrays/max_sum_k_disjoint_subarrays.py) | O(nk) time, O(k) space | [Explanation](notes/max_sum_k_disjoint_subarrays.md) |
 | 381 | [Partition an array with duplicate penalties](arrays/minimum_trimmed_partition_cost.py) | O(n²) time, O(n) space | [Explanation](notes/minimum_trimmed_partition_cost.md) |
+| 382 | [Count distinct subarrays with limited divisible elements](arrays/count_distinct_subarrays_limited_divisible.py) | O(n²) expected time and space | [Explanation](notes/count_distinct_subarrays_limited_divisible.md) |
