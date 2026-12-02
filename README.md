@@ -394,3 +394,4 @@ half-open intervals. See each implementation for its exact contract.
 | 366 | [Sum bitwise OR values over every contiguous subarray](arrays/sum_all_subarray_ors.py) | O(nB) arithmetic/bitwise operations, O(B) auxiliary integer slots | [Explanation](notes/sum_all_subarray_ors.md) |
 | 367 | [Sum bitwise AND values over every contiguous subarray](arrays/sum_all_subarray_ands.py) | O(nB) arithmetic/bitwise operations, O(B) auxiliary integer slots | [Explanation](notes/sum_all_subarray_ands.md) |
 | 368 | [Sum XOR values across all unordered index pairs](arrays/sum_pairwise_xors.py) | O(nB) arithmetic/bitwise operations, O(1) auxiliary integer slots | [Explanation](notes/sum_pairwise_xors.md) |
+| 369 | [Choose a circular rotation maximizing mismatched positions](arrays/maximum_rotation_hamming_distance.py) | O(n squared) time, O(1) auxiliary space | [Explanation](notes/maximum_rotation_hamming_distance.md) |
