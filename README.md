@@ -416,3 +416,4 @@ half-open intervals. See each implementation for its exact contract.
 | 388 | [Sort every downward-right matrix diagonal](arrays/sort_matrix_diagonals.py) | O(r + r c log(min(r, c) + 1)) time, O(r + r c) space including output | [Explanation](notes/sort_matrix_diagonals.md) |
 | 389 | [Rotate each matrix perimeter ring](arrays/rotate_matrix_rings.py) | O(r + r c) time and space including output | [Explanation](notes/rotate_matrix_rings.md) |
 | 390 | [Find the longest increasing path across grid columns](arrays/maximum_increasing_grid_moves.py) | O(r + r c) time, O(r) space | [Explanation](notes/maximum_increasing_grid_moves.md) |
+| 391 | [Find the initial health needed for a grid path](arrays/minimum_initial_grid_health.py) | O(r + r c) time, O(c) space | [Explanation](notes/minimum_initial_grid_health.md) |
