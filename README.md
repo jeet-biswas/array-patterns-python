@@ -399,3 +399,4 @@ half-open intervals. See each implementation for its exact contract.
 | 371 | [Largest window minimum for every possible window length](arrays/maximum_window_minimums.py) | O(n) time, O(n) space | [Explanation](notes/maximum_window_minimums.md) |
 | 372 | [Find the second strictly greater value to the right](arrays/second_greater_right.py) | O(n) time, O(n) space | [Explanation](notes/second_greater_right.md) |
 | 373 | [Find the nearest strictly smaller predecessor at each index](arrays/previous_smaller_indices.py) | O(n) time, O(n) space | [Explanation](notes/previous_smaller_indices.md) |
+| 374 | [Count visible height pairs allowing equal-height intermediates](arrays/count_visible_height_pairs.py) | O(n) time, O(n) space | [Explanation](notes/count_visible_height_pairs.md) |
