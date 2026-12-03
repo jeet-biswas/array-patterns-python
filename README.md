@@ -447,3 +447,4 @@ half-open intervals. See each implementation for its exact contract.
 | 419 | [Find the longest window alternating odd and even values](arrays/longest_alternating_parity_subarray.py) | O(n) time, O(1) space | [Explanation](notes/longest_alternating_parity_subarray.md) |
 | 420 | [Find the longest window with equal zero, one, and two counts](arrays/longest_balanced_ternary.py) | O(n) expected time, O(n) space | [Explanation](notes/longest_balanced_ternary.md) |
 | 421 | [Count windows with equal zero, one, and two counts](arrays/count_balanced_ternary_subarrays.py) | O(n) expected time, O(n) space | [Explanation](notes/count_balanced_ternary_subarrays.md) |
+| 422 | [Minimize flips to make a binary array nondecreasing](arrays/minimum_monotone_binary_flips.py) | O(n) time, O(1) space | [Explanation](notes/minimum_monotone_binary_flips.md) |
