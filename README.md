@@ -439,3 +439,4 @@ half-open intervals. See each implementation for its exact contract.
 | 411 | [Find nearest target distances around a circular array](arrays/circular_target_distances.py) | O(n) time and output space | [Explanation](notes/circular_target_distances.md) |
 | 412 | [Select the k closest values from a sorted array](arrays/closest_k_sorted_values.py) | O(log(n + 1) + k) time, O(k) output space | [Explanation](notes/closest_k_sorted_values.md) |
 | 413 | [Find a target-sum pair in sorted input with constant space](arrays/sorted_two_sum_indices.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/sorted_two_sum_indices.md) |
+| 414 | [Find the largest cross-array pair sum below a bound](arrays/largest_cross_sum_below.py) | O(m log(m + 1) + n log(m + 1)) time, O(m) space | [Explanation](notes/largest_cross_sum_below.md) |
