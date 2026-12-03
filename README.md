@@ -426,3 +426,4 @@ half-open intervals. See each implementation for its exact contract.
 | 398 | [Interleave nonnegative and negative values stably](arrays/alternate_signs_stably.py) | O(n) time and space | [Explanation](notes/alternate_signs_stably.md) |
 | 399 | [Merge sorted arrays into a unique union](arrays/sorted_unique_union.py) | O(n + m) time, O(n + m) output space | [Explanation](notes/sorted_unique_union.md) |
 | 400 | [Find the multiplicity-aware symmetric difference](arrays/multiset_symmetric_difference.py) | O(n + m + u log(u + 1)) expected time, O(n + m) space | [Explanation](notes/multiset_symmetric_difference.md) |
+| 401 | [Sort by a specified value priority](arrays/relative_priority_sort.py) | O(p + n log(n + 1)) expected time, O(p + n) space | [Explanation](notes/relative_priority_sort.md) |
