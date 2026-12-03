@@ -429,3 +429,4 @@ half-open intervals. See each implementation for its exact contract.
 | 401 | [Sort by a specified value priority](arrays/relative_priority_sort.py) | O(p + n log(n + 1)) expected time, O(p + n) space | [Explanation](notes/relative_priority_sort.md) |
 | 402 | [Order values by increasing frequency with descending ties](arrays/sort_by_frequency.py) | O(n log(n + 1)) expected time, O(n) space | [Explanation](notes/sort_by_frequency.md) |
 | 403 | [Find the closest pair of equal values by index](arrays/minimum_equal_value_distance.py) | O(n) expected time, O(n) space | [Explanation](notes/minimum_equal_value_distance.md) |
+| 404 | [Find the nearest target distance at every index](arrays/nearest_target_distances.py) | O(n) time and output space | [Explanation](notes/nearest_target_distances.md) |
