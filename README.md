@@ -433,3 +433,4 @@ half-open intervals. See each implementation for its exact contract.
 | 405 | [Encode consecutive equal-value runs](arrays/run_length_encode.py) | O(n) time, O(n) output space | [Explanation](notes/run_length_encode.md) |
 | 406 | [Expand run-length encoded integer arrays](arrays/run_length_decode.py) | O(r + N) time, O(N) output space | [Explanation](notes/run_length_decode.md) |
 | 407 | [Compose two index permutations](arrays/compose_index_permutations.py) | O(n) expected time and space | [Explanation](notes/compose_index_permutations.md) |
+| 408 | [Find the permutation cycle length containing each index](arrays/permutation_cycle_lengths.py) | O(n) expected time and space | [Explanation](notes/permutation_cycle_lengths.md) |
