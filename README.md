@@ -456,3 +456,4 @@ half-open intervals. See each implementation for its exact contract.
 | 428 | [Maximize the sum of an alternating-parity subsequence](arrays/max_sum_alternating_parity_subsequence.py) | O(n) time, O(1) space | [Explanation](notes/max_sum_alternating_parity_subsequence.md) |
 | 429 | [Count fixed-size index subsets with a target sum](arrays/count_fixed_size_subset_sums.py) | O(n k R) expected arithmetic/map operations, O(k R) integer slots | [Explanation](notes/count_fixed_size_subset_sums.md) |
 | 430 | [Sum value differences over every inversion](arrays/weighted_inversion_distance.py) | O(n log(n + 1)) expected time, O(n) space | [Explanation](notes/weighted_inversion_distance.md) |
+| 431 | [Count index pairs increasing in both arrays](arrays/dominance_pair_count.py) | O(n log²(n + 1)) expected time, O(n log(n + 1)) space | [Explanation](notes/dominance_pair_count.md) |
