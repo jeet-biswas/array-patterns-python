@@ -424,3 +424,4 @@ half-open intervals. See each implementation for its exact contract.
 | 396 | [Find the largest zero-sum submatrix area](arrays/largest_zero_sum_submatrix_area.py) | O(r + r² c) expected time, O(c) space | [Explanation](notes/largest_zero_sum_submatrix_area.md) |
 | 397 | [Stably partition even values before odd values](arrays/stable_even_first.py) | O(n) time and output space | [Explanation](notes/stable_even_first.md) |
 | 398 | [Interleave nonnegative and negative values stably](arrays/alternate_signs_stably.py) | O(n) time and space | [Explanation](notes/alternate_signs_stably.md) |
+| 399 | [Merge sorted arrays into a unique union](arrays/sorted_unique_union.py) | O(n + m) time, O(n + m) output space | [Explanation](notes/sorted_unique_union.md) |
