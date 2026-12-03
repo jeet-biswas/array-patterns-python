@@ -461,3 +461,4 @@ half-open intervals. See each implementation for its exact contract.
 | 433 | [Count subarrays with an exact maximum-minus-minimum](arrays/count_subarrays_exact_range.py) | O(n) time, O(n) space | [Explanation](notes/count_subarrays_exact_range.md) |
 | 434 | [Sum the distinct-value counts of all subarrays](arrays/total_subarray_distinct_counts.py) | O(n) expected time, O(n) space | [Explanation](notes/total_subarray_distinct_counts.md) |
 | 435 | [Sum lengths of all subarrays having a target sum](arrays/sum_subarray_lengths_target_sum.py) | O(n) expected time, O(n) space | [Explanation](notes/sum_subarray_lengths_target_sum.md) |
+| 436 | [Maximize a subarray sum with a limit on negative entries](arrays/maximum_sum_bounded_negative_count.py) | O(n) time, O(n) space | [Explanation](notes/maximum_sum_bounded_negative_count.md) |
