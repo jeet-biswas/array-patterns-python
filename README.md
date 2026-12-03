@@ -445,3 +445,4 @@ half-open intervals. See each implementation for its exact contract.
 | 417 | [Find unique values shared by every sorted array](arrays/intersect_k_sorted_arrays.py) | O(k + N) time, O(m) auxiliary space plus output | [Explanation](notes/intersect_k_sorted_arrays.md) |
 | 418 | [Find the longest strictly rising-then-falling window](arrays/longest_bitonic_subarray.py) | O(n) time, O(n) space | [Explanation](notes/longest_bitonic_subarray.md) |
 | 419 | [Find the longest window alternating odd and even values](arrays/longest_alternating_parity_subarray.py) | O(n) time, O(1) space | [Explanation](notes/longest_alternating_parity_subarray.md) |
+| 420 | [Find the longest window with equal zero, one, and two counts](arrays/longest_balanced_ternary.py) | O(n) expected time, O(n) space | [Explanation](notes/longest_balanced_ternary.md) |
