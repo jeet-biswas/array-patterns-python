@@ -440,3 +440,4 @@ half-open intervals. See each implementation for its exact contract.
 | 412 | [Select the k closest values from a sorted array](arrays/closest_k_sorted_values.py) | O(log(n + 1) + k) time, O(k) output space | [Explanation](notes/closest_k_sorted_values.md) |
 | 413 | [Find a target-sum pair in sorted input with constant space](arrays/sorted_two_sum_indices.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/sorted_two_sum_indices.md) |
 | 414 | [Find the largest cross-array pair sum below a bound](arrays/largest_cross_sum_below.py) | O(m log(m + 1) + n log(m + 1)) time, O(m) space | [Explanation](notes/largest_cross_sum_below.md) |
+| 415 | [Find the smallest difference between two arrays](arrays/minimum_cross_array_difference.py) | O(n log(n + 1) + m log(m + 1)) time, O(n + m) space | [Explanation](notes/minimum_cross_array_difference.md) |
