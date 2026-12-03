@@ -441,3 +441,4 @@ half-open intervals. See each implementation for its exact contract.
 | 413 | [Find a target-sum pair in sorted input with constant space](arrays/sorted_two_sum_indices.py) | O(n) time, O(1) auxiliary space | [Explanation](notes/sorted_two_sum_indices.md) |
 | 414 | [Find the largest cross-array pair sum below a bound](arrays/largest_cross_sum_below.py) | O(m log(m + 1) + n log(m + 1)) time, O(m) space | [Explanation](notes/largest_cross_sum_below.md) |
 | 415 | [Find the smallest difference between two arrays](arrays/minimum_cross_array_difference.py) | O(n log(n + 1) + m log(m + 1)) time, O(n + m) space | [Explanation](notes/minimum_cross_array_difference.md) |
+| 416 | [Merge many sorted arrays with a heap](arrays/merge_k_sorted_arrays.py) | O(k + N log(k + 1)) time, O(k) auxiliary space plus output | [Explanation](notes/merge_k_sorted_arrays.md) |
