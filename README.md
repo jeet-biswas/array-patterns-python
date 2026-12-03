@@ -427,3 +427,4 @@ half-open intervals. See each implementation for its exact contract.
 | 399 | [Merge sorted arrays into a unique union](arrays/sorted_unique_union.py) | O(n + m) time, O(n + m) output space | [Explanation](notes/sorted_unique_union.md) |
 | 400 | [Find the multiplicity-aware symmetric difference](arrays/multiset_symmetric_difference.py) | O(n + m + u log(u + 1)) expected time, O(n + m) space | [Explanation](notes/multiset_symmetric_difference.md) |
 | 401 | [Sort by a specified value priority](arrays/relative_priority_sort.py) | O(p + n log(n + 1)) expected time, O(p + n) space | [Explanation](notes/relative_priority_sort.md) |
+| 402 | [Order values by increasing frequency with descending ties](arrays/sort_by_frequency.py) | O(n log(n + 1)) expected time, O(n) space | [Explanation](notes/sort_by_frequency.md) |
