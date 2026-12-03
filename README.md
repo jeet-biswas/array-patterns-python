@@ -450,3 +450,4 @@ half-open intervals. See each implementation for its exact contract.
 | 422 | [Minimize flips to make a binary array nondecreasing](arrays/minimum_monotone_binary_flips.py) | O(n) time, O(1) space | [Explanation](notes/minimum_monotone_binary_flips.md) |
 | 423 | [Minimize deletions to make an array nondecreasing](arrays/minimum_nondecreasing_deletions.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/minimum_nondecreasing_deletions.md) |
 | 424 | [Maximize a strict mountain subsequence sum](arrays/max_sum_bitonic_subsequence.py) | O(n squared) time, O(n) space | [Explanation](notes/max_sum_bitonic_subsequence.md) |
+| 425 | [Count strict mountain index subsequences](arrays/count_bitonic_subsequences.py) | O(n squared) arithmetic operations, O(n) integer slots | [Explanation](notes/count_bitonic_subsequences.md) |
