@@ -431,3 +431,4 @@ half-open intervals. See each implementation for its exact contract.
 | 403 | [Find the closest pair of equal values by index](arrays/minimum_equal_value_distance.py) | O(n) expected time, O(n) space | [Explanation](notes/minimum_equal_value_distance.md) |
 | 404 | [Find the nearest target distance at every index](arrays/nearest_target_distances.py) | O(n) time and output space | [Explanation](notes/nearest_target_distances.md) |
 | 405 | [Encode consecutive equal-value runs](arrays/run_length_encode.py) | O(n) time, O(n) output space | [Explanation](notes/run_length_encode.md) |
+| 406 | [Expand run-length encoded integer arrays](arrays/run_length_decode.py) | O(r + N) time, O(N) output space | [Explanation](notes/run_length_decode.md) |
