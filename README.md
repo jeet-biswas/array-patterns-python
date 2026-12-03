@@ -460,3 +460,4 @@ half-open intervals. See each implementation for its exact contract.
 | 432 | [Maximize a subarray sum after one optional adjacent swap](arrays/max_sum_one_adjacent_swap.py) | O(n) time, O(n) space | [Explanation](notes/max_sum_one_adjacent_swap.md) |
 | 433 | [Count subarrays with an exact maximum-minus-minimum](arrays/count_subarrays_exact_range.py) | O(n) time, O(n) space | [Explanation](notes/count_subarrays_exact_range.md) |
 | 434 | [Sum the distinct-value counts of all subarrays](arrays/total_subarray_distinct_counts.py) | O(n) expected time, O(n) space | [Explanation](notes/total_subarray_distinct_counts.md) |
+| 435 | [Sum lengths of all subarrays having a target sum](arrays/sum_subarray_lengths_target_sum.py) | O(n) expected time, O(n) space | [Explanation](notes/sum_subarray_lengths_target_sum.md) |
