@@ -451,3 +451,4 @@ half-open intervals. See each implementation for its exact contract.
 | 423 | [Minimize deletions to make an array nondecreasing](arrays/minimum_nondecreasing_deletions.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/minimum_nondecreasing_deletions.md) |
 | 424 | [Maximize a strict mountain subsequence sum](arrays/max_sum_bitonic_subsequence.py) | O(n squared) time, O(n) space | [Explanation](notes/max_sum_bitonic_subsequence.md) |
 | 425 | [Count strict mountain index subsequences](arrays/count_bitonic_subsequences.py) | O(n squared) arithmetic operations, O(n) integer slots | [Explanation](notes/count_bitonic_subsequences.md) |
+| 426 | [Find the cheapest strictly increasing index triplet](arrays/minimum_cost_increasing_triplet.py) | O(n squared) time, O(1) auxiliary space | [Explanation](notes/minimum_cost_increasing_triplet.md) |
