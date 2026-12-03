@@ -435,3 +435,4 @@ half-open intervals. See each implementation for its exact contract.
 | 407 | [Compose two index permutations](arrays/compose_index_permutations.py) | O(n) expected time and space | [Explanation](notes/compose_index_permutations.md) |
 | 408 | [Find the permutation cycle length containing each index](arrays/permutation_cycle_lengths.py) | O(n) expected time and space | [Explanation](notes/permutation_cycle_lengths.md) |
 | 409 | [Count adjacent swaps needed to transform distinct-value arrays](arrays/adjacent_swaps_between_permutations.py) | O(n log(n + 1)) expected time, O(n) space | [Explanation](notes/adjacent_swaps_between_permutations.md) |
+| 410 | [Find the kth missing nonnegative integer](arrays/kth_missing_nonnegative.py) | O(log(n + 1)) time, O(1) space | [Explanation](notes/kth_missing_nonnegative.md) |
