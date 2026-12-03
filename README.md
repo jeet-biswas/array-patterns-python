@@ -454,3 +454,4 @@ half-open intervals. See each implementation for its exact contract.
 | 426 | [Find the cheapest strictly increasing index triplet](arrays/minimum_cost_increasing_triplet.py) | O(n squared) time, O(1) auxiliary space | [Explanation](notes/minimum_cost_increasing_triplet.md) |
 | 427 | [Count strictly decreasing subsequences of a fixed length](arrays/count_decreasing_length_k.py) | O(n k log(n + 1)) arithmetic operations, O(n k) integer slots | [Explanation](notes/count_decreasing_length_k.md) |
 | 428 | [Maximize the sum of an alternating-parity subsequence](arrays/max_sum_alternating_parity_subsequence.py) | O(n) time, O(1) space | [Explanation](notes/max_sum_alternating_parity_subsequence.md) |
+| 429 | [Count fixed-size index subsets with a target sum](arrays/count_fixed_size_subset_sums.py) | O(n k R) expected arithmetic/map operations, O(k R) integer slots | [Explanation](notes/count_fixed_size_subset_sums.md) |
