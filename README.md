@@ -459,3 +459,4 @@ half-open intervals. See each implementation for its exact contract.
 | 431 | [Count index pairs increasing in both arrays](arrays/dominance_pair_count.py) | O(n log²(n + 1)) expected time, O(n log(n + 1)) space | [Explanation](notes/dominance_pair_count.md) |
 | 432 | [Maximize a subarray sum after one optional adjacent swap](arrays/max_sum_one_adjacent_swap.py) | O(n) time, O(n) space | [Explanation](notes/max_sum_one_adjacent_swap.md) |
 | 433 | [Count subarrays with an exact maximum-minus-minimum](arrays/count_subarrays_exact_range.py) | O(n) time, O(n) space | [Explanation](notes/count_subarrays_exact_range.md) |
+| 434 | [Sum the distinct-value counts of all subarrays](arrays/total_subarray_distinct_counts.py) | O(n) expected time, O(n) space | [Explanation](notes/total_subarray_distinct_counts.md) |
