@@ -434,3 +434,4 @@ half-open intervals. See each implementation for its exact contract.
 | 406 | [Expand run-length encoded integer arrays](arrays/run_length_decode.py) | O(r + N) time, O(N) output space | [Explanation](notes/run_length_decode.md) |
 | 407 | [Compose two index permutations](arrays/compose_index_permutations.py) | O(n) expected time and space | [Explanation](notes/compose_index_permutations.md) |
 | 408 | [Find the permutation cycle length containing each index](arrays/permutation_cycle_lengths.py) | O(n) expected time and space | [Explanation](notes/permutation_cycle_lengths.md) |
+| 409 | [Count adjacent swaps needed to transform distinct-value arrays](arrays/adjacent_swaps_between_permutations.py) | O(n log(n + 1)) expected time, O(n) space | [Explanation](notes/adjacent_swaps_between_permutations.md) |
