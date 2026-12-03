@@ -443,3 +443,4 @@ half-open intervals. See each implementation for its exact contract.
 | 415 | [Find the smallest difference between two arrays](arrays/minimum_cross_array_difference.py) | O(n log(n + 1) + m log(m + 1)) time, O(n + m) space | [Explanation](notes/minimum_cross_array_difference.md) |
 | 416 | [Merge many sorted arrays with a heap](arrays/merge_k_sorted_arrays.py) | O(k + N log(k + 1)) time, O(k) auxiliary space plus output | [Explanation](notes/merge_k_sorted_arrays.md) |
 | 417 | [Find unique values shared by every sorted array](arrays/intersect_k_sorted_arrays.py) | O(k + N) time, O(m) auxiliary space plus output | [Explanation](notes/intersect_k_sorted_arrays.md) |
+| 418 | [Find the longest strictly rising-then-falling window](arrays/longest_bitonic_subarray.py) | O(n) time, O(n) space | [Explanation](notes/longest_bitonic_subarray.md) |
