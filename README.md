@@ -463,3 +463,4 @@ half-open intervals. See each implementation for its exact contract.
 | 435 | [Sum lengths of all subarrays having a target sum](arrays/sum_subarray_lengths_target_sum.py) | O(n) expected time, O(n) space | [Explanation](notes/sum_subarray_lengths_target_sum.md) |
 | 436 | [Maximize a subarray sum with a limit on negative entries](arrays/maximum_sum_bounded_negative_count.py) | O(n) time, O(n) space | [Explanation](notes/maximum_sum_bounded_negative_count.md) |
 | 437 | [Count signed subarray sums below a strict threshold](arrays/count_subarrays_sum_below.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/count_subarrays_sum_below.md) |
+| 438 | [Find the shortest exact-sum window with signed values](arrays/shortest_target_sum_window.py) | O(n) expected time, O(n) space | [Explanation](notes/shortest_target_sum_window.md) |
