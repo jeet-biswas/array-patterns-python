@@ -485,3 +485,4 @@ half-open intervals. See each implementation for its exact contract.
 | 457 | [Minimize replacements to alternate two distinct values](arrays/minimum_changes_alternating_values.py) | O(n) expected time and space | [Explanation](notes/minimum_changes_alternating_values.md) |
 | 458 | [Find the longest prefix equalized by deleting one occurrence](arrays/longest_equal_frequency_prefix.py) | O(n) expected time and space | [Explanation](notes/longest_equal_frequency_prefix.md) |
 | 459 | [Minimize unit changes to set the upper median](arrays/minimum_median_adjustment_cost.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/minimum_median_adjustment_cost.md) |
+| 460 | [Count pairs whose absolute difference lies in an interval](arrays/count_pairs_difference_interval.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/count_pairs_difference_interval.md) |
