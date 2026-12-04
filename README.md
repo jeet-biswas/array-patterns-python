@@ -473,3 +473,4 @@ half-open intervals. See each implementation for its exact contract.
 | 445 | [Find the smallest subset whose GCD is one](arrays/minimum_subset_gcd_one_size.py) | O(n R) expected map/GCD operations, O(R) space | [Explanation](notes/minimum_subset_gcd_one_size.md) |
 | 446 | [Find the shortest contiguous window with GCD one](arrays/minimum_subarray_gcd_one_length.py) | O(n R) expected map/GCD operations, O(R) space | [Explanation](notes/minimum_subarray_gcd_one_length.md) |
 | 447 | [Count index pairs with a divisible sum](arrays/count_pairs_sum_divisible.py) | O(n) expected time, O(min(n, m)) space | [Explanation](notes/count_pairs_sum_divisible.md) |
+| 448 | [Answer range minimum-excluded-value queries offline](arrays/offline_range_mex.py) | O((n + q) log(n + q + 2)) time, O(n + q) space | [Explanation](notes/offline_range_mex.md) |
