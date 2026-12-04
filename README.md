@@ -484,3 +484,4 @@ half-open intervals. See each implementation for its exact contract.
 | 456 | [Find the longest window with limited equal-neighbor pairs](arrays/longest_window_equal_adjacent_budget.py) | O(n) time, O(1) space | [Explanation](notes/longest_window_equal_adjacent_budget.md) |
 | 457 | [Minimize replacements to alternate two distinct values](arrays/minimum_changes_alternating_values.py) | O(n) expected time and space | [Explanation](notes/minimum_changes_alternating_values.md) |
 | 458 | [Find the longest prefix equalized by deleting one occurrence](arrays/longest_equal_frequency_prefix.py) | O(n) expected time and space | [Explanation](notes/longest_equal_frequency_prefix.md) |
+| 459 | [Minimize unit changes to set the upper median](arrays/minimum_median_adjustment_cost.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/minimum_median_adjustment_cost.md) |
