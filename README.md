@@ -478,3 +478,4 @@ half-open intervals. See each implementation for its exact contract.
 | 450 | [Find the maximum XOR of any index subset](arrays/maximum_subset_xor.py) | O(n (B + 1)) bitwise/comparison operations, O(B + 1) integer slots | [Explanation](notes/maximum_subset_xor.md) |
 | 451 | [Minimize the largest spread across exactly k contiguous blocks](arrays/minimum_partition_max_spread.py) | O(n log(D + 2)) time, O(1) space | [Explanation](notes/minimum_partition_max_spread.md) |
 | 452 | [Minimize the sum of spreads over exactly k blocks](arrays/minimum_partition_sum_spreads.py) | O(k n squared) time, O(n) space | [Explanation](notes/minimum_partition_sum_spreads.md) |
+| 453 | [Maximize k disjoint window sums with a minimum length](arrays/maximum_sum_k_min_length_windows.py) | O(k n) time, O(n) space | [Explanation](notes/maximum_sum_k_min_length_windows.md) |
