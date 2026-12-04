@@ -475,3 +475,4 @@ half-open intervals. See each implementation for its exact contract.
 | 447 | [Count index pairs with a divisible sum](arrays/count_pairs_sum_divisible.py) | O(n) expected time, O(min(n, m)) space | [Explanation](notes/count_pairs_sum_divisible.md) |
 | 448 | [Answer range minimum-excluded-value queries offline](arrays/offline_range_mex.py) | O((n + q) log(n + q + 2)) time, O(n + q) space | [Explanation](notes/offline_range_mex.md) |
 | 449 | [Answer static range GCD queries with a sparse table](arrays/range_gcd_queries.py) | O(n log(n + 1) + q) GCD operations, O(n log(n + 1) + q) space | [Explanation](notes/range_gcd_queries.md) |
+| 450 | [Find the maximum XOR of any index subset](arrays/maximum_subset_xor.py) | O(n (B + 1)) bitwise/comparison operations, O(B + 1) integer slots | [Explanation](notes/maximum_subset_xor.md) |
