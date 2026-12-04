@@ -467,3 +467,4 @@ half-open intervals. See each implementation for its exact contract.
 | 439 | [Count negative, zero, and positive subarray products](arrays/subarray_product_sign_counts.py) | O(n) time, O(1) space | [Explanation](notes/subarray_product_sign_counts.md) |
 | 440 | [Count exact-product windows including signs and zeros](arrays/count_subarrays_product_equal.py) | O(n R) expected map/arithmetic operations, O(R) integer states | [Explanation](notes/count_subarrays_product_equal.md) |
 | 441 | [Sum the GCD of every contiguous subarray](arrays/sum_subarray_gcds.py) | O(n R) expected map/GCD operations, O(R) states | [Explanation](notes/sum_subarray_gcds.md) |
+| 442 | [Sum the LCM of every contiguous subarray](arrays/sum_subarray_lcms.py) | O(n R) expected map/LCM operations, O(R) integer states | [Explanation](notes/sum_subarray_lcms.md) |
