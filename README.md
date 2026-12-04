@@ -480,3 +480,4 @@ half-open intervals. See each implementation for its exact contract.
 | 452 | [Minimize the sum of spreads over exactly k blocks](arrays/minimum_partition_sum_spreads.py) | O(k n squared) time, O(n) space | [Explanation](notes/minimum_partition_sum_spreads.md) |
 | 453 | [Maximize k disjoint window sums with a minimum length](arrays/maximum_sum_k_min_length_windows.py) | O(k n) time, O(n) space | [Explanation](notes/maximum_sum_k_min_length_windows.md) |
 | 454 | [Minimize squared segment sums over exactly k blocks](arrays/minimum_squared_partition_sum.py) | O(k n squared) arithmetic operations, O(n) integer slots | [Explanation](notes/minimum_squared_partition_sum.md) |
+| 455 | [Find the longest subsequence whose neighbors share a factor](arrays/longest_shared_factor_subsequence.py) | O(n squared) GCD operations, O(n) space | [Explanation](notes/longest_shared_factor_subsequence.md) |
