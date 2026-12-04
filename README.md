@@ -471,3 +471,4 @@ half-open intervals. See each implementation for its exact contract.
 | 443 | [Count index pairs with a specified GCD using a divisor sieve](arrays/count_pairs_gcd_target.py) | O(n + M log(M + 1)) time, O(n + M) space | [Explanation](notes/count_pairs_gcd_target.md) |
 | 444 | [Count index subsets with a target GCD](arrays/count_subsets_gcd_target.py) | O(n R) expected map/GCD operations, O(R) integer states | [Explanation](notes/count_subsets_gcd_target.md) |
 | 445 | [Find the smallest subset whose GCD is one](arrays/minimum_subset_gcd_one_size.py) | O(n R) expected map/GCD operations, O(R) space | [Explanation](notes/minimum_subset_gcd_one_size.md) |
+| 446 | [Find the shortest contiguous window with GCD one](arrays/minimum_subarray_gcd_one_length.py) | O(n R) expected map/GCD operations, O(R) space | [Explanation](notes/minimum_subarray_gcd_one_length.md) |
