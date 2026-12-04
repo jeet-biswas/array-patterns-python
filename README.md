@@ -469,3 +469,4 @@ half-open intervals. See each implementation for its exact contract.
 | 441 | [Sum the GCD of every contiguous subarray](arrays/sum_subarray_gcds.py) | O(n R) expected map/GCD operations, O(R) states | [Explanation](notes/sum_subarray_gcds.md) |
 | 442 | [Sum the LCM of every contiguous subarray](arrays/sum_subarray_lcms.py) | O(n R) expected map/LCM operations, O(R) integer states | [Explanation](notes/sum_subarray_lcms.md) |
 | 443 | [Count index pairs with a specified GCD using a divisor sieve](arrays/count_pairs_gcd_target.py) | O(n + M log(M + 1)) time, O(n + M) space | [Explanation](notes/count_pairs_gcd_target.md) |
+| 444 | [Count index subsets with a target GCD](arrays/count_subsets_gcd_target.py) | O(n R) expected map/GCD operations, O(R) integer states | [Explanation](notes/count_subsets_gcd_target.md) |
