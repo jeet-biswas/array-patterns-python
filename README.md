@@ -503,3 +503,4 @@ half-open intervals. See each implementation for its exact contract.
 | 475 | [Maximize two fixed-width window sums with a required gap](arrays/max_sum_two_windows_gap.py) | O(n) time and space | [Explanation](notes/max_sum_two_windows_gap.md) |
 | 476 | [Create k strict interior peaks using minimum increments](arrays/minimum_peak_increments.py) | O(n (k + 1)) time, O(n) space | [Explanation](notes/minimum_peak_increments.md) |
 | 477 | [Select exactly k nonadjacent values with maximum sum](arrays/max_sum_exact_k_nonadjacent.py) | O(n k) time, O(k) space for k>0 | [Explanation](notes/max_sum_exact_k_nonadjacent.md) |
+| 478 | [Minimize the maximum value among k nonadjacent selections](arrays/minimum_nonadjacent_capability.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/minimum_nonadjacent_capability.md) |
