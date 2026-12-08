@@ -487,3 +487,4 @@ half-open intervals. See each implementation for its exact contract.
 | 459 | [Minimize unit changes to set the upper median](arrays/minimum_median_adjustment_cost.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/minimum_median_adjustment_cost.md) |
 | 460 | [Count pairs whose absolute difference lies in an interval](arrays/count_pairs_difference_interval.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/count_pairs_difference_interval.md) |
 | 461 | [Maximize target frequency by adding to one contiguous range](arrays/maximum_target_frequency_after_range_add.py) | O(n) expected time, O(n) space | [Explanation](notes/maximum_target_frequency_after_range_add.md) |
+| 462 | [Find all occurrences of an array pattern with KMP](arrays/find_subarray_occurrences.py) | O(n + m) time, O(m) auxiliary space plus output | [Explanation](notes/find_subarray_occurrences.md) |
