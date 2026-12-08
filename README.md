@@ -491,3 +491,4 @@ half-open intervals. See each implementation for its exact contract.
 | 463 | [Find all proper prefix-suffix border lengths](arrays/array_border_lengths.py) | O(n) time and space | [Explanation](notes/array_border_lengths.md) |
 | 464 | [Find the shortest block that tiles an entire array](arrays/smallest_repeating_block_length.py) | O(n) time and space | [Explanation](notes/smallest_repeating_block_length.md) |
 | 465 | [Locate the longest palindromic array window](arrays/longest_palindromic_subarray.py) | O(n squared) time, O(1) auxiliary space | [Explanation](notes/longest_palindromic_subarray.md) |
+| 466 | [Count all palindromic array windows](arrays/count_palindromic_subarrays.py) | O(n) time and space | [Explanation](notes/count_palindromic_subarrays.md) |
