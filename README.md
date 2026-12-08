@@ -510,3 +510,4 @@ half-open intervals. See each implementation for its exact contract.
 | 482 | [Select a ranked subset sum with index multiplicities](arrays/kth_smallest_subset_sum.py) | O(n log(n + 1) + k log(k + 1)) heap operations, O(n + k) space | [Explanation](notes/kth_smallest_subset_sum.md) |
 | 483 | [Count index subsets whose values are pairwise coprime](arrays/count_pairwise_coprime_subsets.py) | O(n squared) GCD operations plus O(2^n) mask operations, O(n + 2^n) space | [Explanation](notes/count_pairwise_coprime_subsets.md) |
 | 484 | [Select minimum-cost indices hitting every fixed-width window](arrays/minimum_window_hitting_cost.py) | O(n) time, O(min(n, w)) auxiliary space | [Explanation](notes/minimum_window_hitting_cost.md) |
+| 485 | [Maximize a subarray sum after removing every copy of one value](arrays/max_sum_after_value_removal.py) | O(n (u + 1)) expected time, O(u) space | [Explanation](notes/max_sum_after_value_removal.md) |
