@@ -498,3 +498,4 @@ half-open intervals. See each implementation for its exact contract.
 | 470 | [Compute insertion, deletion, and substitution distance between arrays](arrays/array_edit_distance.py) | O((n + 1)(m + 1)) time, O(min(n, m) + 1) space | [Explanation](notes/array_edit_distance.md) |
 | 471 | [Minimize deleted value sums to make two arrays equal](arrays/minimum_delete_sum_equal_arrays.py) | O((n + 1)(m + 1)) time, O(m + 1) space | [Explanation](notes/minimum_delete_sum_equal_arrays.md) |
 | 472 | [Count index embeddings of an array pattern](arrays/count_subsequence_embeddings.py) | O(n m + n + m) arithmetic operations, O(m + 1) integer slots | [Explanation](notes/count_subsequence_embeddings.md) |
+| 473 | [Count distinct value subsequences of every length](arrays/distinct_subsequence_counts_by_length.py) | O(n squared) arithmetic operations, O(n u + n) integer slots | [Explanation](notes/distinct_subsequence_counts_by_length.md) |
