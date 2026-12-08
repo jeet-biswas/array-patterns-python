@@ -488,3 +488,4 @@ half-open intervals. See each implementation for its exact contract.
 | 460 | [Count pairs whose absolute difference lies in an interval](arrays/count_pairs_difference_interval.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/count_pairs_difference_interval.md) |
 | 461 | [Maximize target frequency by adding to one contiguous range](arrays/maximum_target_frequency_after_range_add.py) | O(n) expected time, O(n) space | [Explanation](notes/maximum_target_frequency_after_range_add.md) |
 | 462 | [Find all occurrences of an array pattern with KMP](arrays/find_subarray_occurrences.py) | O(n + m) time, O(m) auxiliary space plus output | [Explanation](notes/find_subarray_occurrences.md) |
+| 463 | [Find all proper prefix-suffix border lengths](arrays/array_border_lengths.py) | O(n) time and space | [Explanation](notes/array_border_lengths.md) |
