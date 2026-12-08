@@ -492,3 +492,4 @@ half-open intervals. See each implementation for its exact contract.
 | 464 | [Find the shortest block that tiles an entire array](arrays/smallest_repeating_block_length.py) | O(n) time and space | [Explanation](notes/smallest_repeating_block_length.md) |
 | 465 | [Locate the longest palindromic array window](arrays/longest_palindromic_subarray.py) | O(n squared) time, O(1) auxiliary space | [Explanation](notes/longest_palindromic_subarray.md) |
 | 466 | [Count all palindromic array windows](arrays/count_palindromic_subarrays.py) | O(n) time and space | [Explanation](notes/count_palindromic_subarrays.md) |
+| 467 | [Minimize cuts into palindromic array blocks](arrays/minimum_palindrome_partition_cuts.py) | O(n squared) time and space | [Explanation](notes/minimum_palindrome_partition_cuts.md) |
