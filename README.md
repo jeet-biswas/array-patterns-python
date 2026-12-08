@@ -501,3 +501,4 @@ half-open intervals. See each implementation for its exact contract.
 | 473 | [Count distinct value subsequences of every length](arrays/distinct_subsequence_counts_by_length.py) | O(n squared) arithmetic operations, O(n u + n) integer slots | [Explanation](notes/distinct_subsequence_counts_by_length.md) |
 | 474 | [Find the longest repeated window with disjoint occurrences](arrays/longest_repeated_nonoverlapping_subarray.py) | O(n squared) time, O(n) space | [Explanation](notes/longest_repeated_nonoverlapping_subarray.md) |
 | 475 | [Maximize two fixed-width window sums with a required gap](arrays/max_sum_two_windows_gap.py) | O(n) time and space | [Explanation](notes/max_sum_two_windows_gap.md) |
+| 476 | [Create k strict interior peaks using minimum increments](arrays/minimum_peak_increments.py) | O(n (k + 1)) time, O(n) space | [Explanation](notes/minimum_peak_increments.md) |
