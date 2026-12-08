@@ -505,3 +505,4 @@ half-open intervals. See each implementation for its exact contract.
 | 477 | [Select exactly k nonadjacent values with maximum sum](arrays/max_sum_exact_k_nonadjacent.py) | O(n k) time, O(k) space for k>0 | [Explanation](notes/max_sum_exact_k_nonadjacent.md) |
 | 478 | [Minimize the maximum value among k nonadjacent selections](arrays/minimum_nonadjacent_capability.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/minimum_nonadjacent_capability.md) |
 | 479 | [Place k selections on a circle to maximize the minimum gap](arrays/maximum_circular_minimum_distance.py) | O(n log(n + 1) + n squared log(C + 1)) time, O(n) space | [Explanation](notes/maximum_circular_minimum_distance.md) |
+| 480 | [Find the smallest positive sum no subset can form](arrays/smallest_unrepresentable_subset_sum.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/smallest_unrepresentable_subset_sum.md) |
