@@ -506,3 +506,4 @@ half-open intervals. See each implementation for its exact contract.
 | 478 | [Minimize the maximum value among k nonadjacent selections](arrays/minimum_nonadjacent_capability.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/minimum_nonadjacent_capability.md) |
 | 479 | [Place k selections on a circle to maximize the minimum gap](arrays/maximum_circular_minimum_distance.py) | O(n log(n + 1) + n squared log(C + 1)) time, O(n) space | [Explanation](notes/maximum_circular_minimum_distance.md) |
 | 480 | [Find the smallest positive sum no subset can form](arrays/smallest_unrepresentable_subset_sum.py) | O(n log(n + 1)) time, O(n) space | [Explanation](notes/smallest_unrepresentable_subset_sum.md) |
+| 481 | [Count signed index subsets whose sum lies in an interval](arrays/count_subset_sums_interval.py) | O((n + 1) 2^ceil(n/2)) time, O(2^ceil(n/2)) space | [Explanation](notes/count_subset_sums_interval.md) |
