@@ -496,3 +496,4 @@ half-open intervals. See each implementation for its exact contract.
 | 468 | [Find the longest palindromic index subsequence](arrays/longest_palindromic_subsequence_length.py) | O(n squared) time, O(n) space | [Explanation](notes/longest_palindromic_subsequence_length.md) |
 | 469 | [Reconstruct a shortest common array supersequence](arrays/shortest_common_supersequence.py) | O((n + 1)(m + 1)) time and space | [Explanation](notes/shortest_common_supersequence.md) |
 | 470 | [Compute insertion, deletion, and substitution distance between arrays](arrays/array_edit_distance.py) | O((n + 1)(m + 1)) time, O(min(n, m) + 1) space | [Explanation](notes/array_edit_distance.md) |
+| 471 | [Minimize deleted value sums to make two arrays equal](arrays/minimum_delete_sum_equal_arrays.py) | O((n + 1)(m + 1)) time, O(m + 1) space | [Explanation](notes/minimum_delete_sum_equal_arrays.md) |
